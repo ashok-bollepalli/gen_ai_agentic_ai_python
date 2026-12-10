@@ -1,5 +1,11 @@
-openai>=1.60.0
-chromadb>=0.6.0
-pypdf>=5.0.0
-python-dotenv>=1.0.1
-streamlit>=1.40.0
+langchain
+langchain-community
+langchain-experimental
+langchain-text-splitters
+langchain-ollama
+langchain-chroma
+chromadb
+pypdf
+sentence-transformers
+ddgs
+streamlit
