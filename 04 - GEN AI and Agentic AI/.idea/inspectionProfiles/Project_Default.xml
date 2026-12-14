@@ -1,0 +1,42 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="streamlit" />
+          <option value="langchain" />
+          <option value="langchain-openai" />
+          <option value="langchain-pinecone" />
+          <option value="langchain-text-splitters" />
+          <option value="pinecone" />
+          <option value="python-dotenv" />
+          <option value="crewai" />
+          <option value="openai" />
+          <option value="langchain-community" />
+          <option value="langchain-experimental" />
+          <option value="langchain-ollama" />
+          <option value="langchain-chroma" />
+          <option value="chromadb" />
+          <option value="pypdf" />
+          <option value="sentence-transformers" />
+          <option value="ddgs" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStubPackagesAdvertiser" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pandas" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="chromadb" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
