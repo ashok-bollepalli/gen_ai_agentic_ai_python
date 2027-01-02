@@ -19,7 +19,7 @@ services:
       retries: 20
 
   streamlit:
-    build: .
+    image: py-app
     container_name: student_streamlit
     restart: unless-stopped
     depends_on:
